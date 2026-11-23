@@ -33,8 +33,7 @@
               "title": "Computer Graphics Forum - 2025 - Snoep - Robust Construction of Polycube Segmentations via Dual Loops-1.pdf"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -116,8 +115,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "07c3e573811baef2",
@@ -228,7 +226,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "793cfba78f2879fb",
+  "active": "e952cb9dc56f24f1",
   "lastOpenFiles": [
     "Hex-Mesh Generation and Processing.md",
     "2026-10-30.md",
