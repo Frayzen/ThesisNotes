@@ -33,7 +33,8 @@
               "title": "Computer Graphics Forum - 2025 - Snoep - Robust Construction of Polycube Segmentations via Dual Loops-1.pdf"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -226,8 +227,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e952cb9dc56f24f1",
+  "active": "793cfba78f2879fb",
   "lastOpenFiles": [
+    "CubeCover/Assemble the system.md",
     "Hex-Mesh Generation and Processing.md",
     "2026-10-30.md",
     "Bibliography/My Library/LayTracks3D A New Approach to Meshing General Solids using Medial Axis Transform.md",
@@ -250,7 +252,6 @@
     "Bibliography/My Library/How close is a quad mesh to a polycube.md",
     "Bibliography/My Library/Loopy Cuts Surface-Field Aware Block Decomposition for Hex-Meshing.md",
     "CubeCover/CubeCoverPipeline.md",
-    "CubeCover/Assemble the system.md",
     "Meeting Notes/15.10.2026.md",
     "Further reading needed.md",
     "Meeting Notes",
